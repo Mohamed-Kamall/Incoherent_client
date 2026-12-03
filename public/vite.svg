@@ -1,8 +1,10 @@
-<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+<svg width="772" height="308" xmlns="http://www.w3.org/2000/svg">
 
  <g>
   <title>Layer 1</title>
-  <path id="svg_1" d="m172,197l140,0l27,110l-134,0l-33,-110z" opacity="undefined" stroke="#000" fill="#bb4d00"/>
-  <path stroke="#000" id="svg_2" d="m322,174l187,24l0,109l-187,-23l0,-110z" opacity="undefined" fill="#046000"/>
+  <g stroke="null" id="svg_3">
+   <path stroke="#000" id="svg_1" d="m9.00001,54.38279l313.64985,0l60.48961,246.43916l-300.20771,0l-73.93175,-246.43916z" opacity="undefined" fill="#bb4d00"/>
+   <path stroke="#000" id="svg_2" d="m345.05342,2.8546l418.94657,53.76855l0,244.19881l-418.94657,-51.52819l0,-246.43916z" opacity="undefined" fill="#046000"/>
+  </g>
  </g>
 </svg>
