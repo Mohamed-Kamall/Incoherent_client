@@ -1,0 +1,7 @@
+/* import once, e.g. in src/index.css:  @import "./incoherent.css"; */
+@keyframes inc-shake {
+  20%, 60% { transform: translateX(-7px); }
+  40%, 80% { transform: translateX(7px); }
+}
+.inc-shake { animation: inc-shake 0.4s; }
+@media (prefers-reduced-motion: reduce) { .inc-shake { animation: none; } }
